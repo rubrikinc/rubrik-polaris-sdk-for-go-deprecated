@@ -1,6 +1,6 @@
 query AllPolarisEventPerTimePeriod(
   $timeAgo: DateTime
-  $clusterId: String
+  $clusterId: UUID!
   $after: String
 ) {
   activitySeriesConnection(
